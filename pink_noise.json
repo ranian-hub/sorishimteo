@@ -1,0 +1,22 @@
+{
+  "android": {
+    "latestVersion": "1.0.0",
+    "minVersion": "1.0.0",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.sorishimteo.pinknoise"
+  },
+  "ios": {
+    "latestVersion": "1.0.0",
+    "minVersion": "1.0.0",
+    "storeUrl": null
+  },
+  "updateMessage": "더 편하게 쓰실 수 있도록 새 버전이 나왔어요.",
+  "ads": {
+    "enabled": true,
+    "interstitialEveryNPlays": 3
+  },
+  "notice": {
+    "id": "",
+    "text": "",
+    "url": null
+  }
+}
