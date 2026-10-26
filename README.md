@@ -8,6 +8,8 @@
 | `pink_noise.json` | 소리쉼터 핑크노이즈 (com.sorishimteo.pinknoise) |
 | `white_noise.json` | 소리쉼터 화이트노이즈 (예정) |
 
+개인정보처리방침: `privacy.md` (소리쉼터 앱), `guest-counter-privacy.md` (손님 카운터)
+
 ## 항목
 
 - `android.latestVersion` / `ios.latestVersion`: 사용자 앱이 이보다 낮으면 "새 버전이 있어요" 안내 (버전마다 한 번, 닫을 수 있음)
