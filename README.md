@@ -8,7 +8,7 @@
 | `pink_noise.json` | 소리쉼터 핑크노이즈 (com.sorishimteo.pinknoise) |
 | `white_noise.json` | 소리쉼터 화이트노이즈 (예정) |
 
-개인정보처리방침: `privacy.md` (소리쉼터 앱), `guest-counter-privacy.md` (손님 카운터)
+개인정보처리방침: `privacy.md` (소리쉼터 앱), `guest-counter-privacy.md` (손님 카운터), `fitpick-privacy.md` (핏픽, https://ranian-hub.github.io/sorishimteo/fitpick-privacy.html)
 
 ## 항목
 
